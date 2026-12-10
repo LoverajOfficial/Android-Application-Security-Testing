@@ -1,4 +1,4 @@
-![Android App Security Learning Lab banner](screenshots/banner.png)
+![Android App Security Learning Lab banner](banner.png)
 
 # 📱 Android App Security Learning Lab
 
